@@ -39,7 +39,7 @@ runs:
         
     - name: Install binstall
       if: steps.check_komac.outputs.komac_installed == 'false'
-      uses: cargo-bins/cargo-binstall@d0c688cadf2cc9c6a61c4f65e292c71d5ba86f23 # main
+      uses: cargo-bins/cargo-binstall@b4b85e1d341d443a4bb416f02d568412764d84f6 # main
 
     - name: Install Komac
       if: steps.check_komac.outputs.komac_installed == 'false'
